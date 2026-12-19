@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/NTE-Team-Builder/sw.js', { scope: '/NTE-Team-Builder/' })})}
