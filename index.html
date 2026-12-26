@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#0E1116" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="description" content="Plan Neverness to Everness teams." />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="NTE Teams" />
+    <link rel="icon" type="image/svg+xml" href="/NTE-Team-Builder/favicon.svg" />
+    <link rel="apple-touch-icon" href="/NTE-Team-Builder/apple-touch-icon.png" />
+    <title>NTE Team Builder</title>
+    <script type="module" crossorigin src="/NTE-Team-Builder/assets/index-I5F0T_Jj.js"></script>
+    <link rel="stylesheet" crossorigin href="/NTE-Team-Builder/assets/index-Cdg3UPCz.css">
+  <link rel="manifest" href="/NTE-Team-Builder/manifest.webmanifest"></head>
+  <body>
+    <!-- Until the app is read and drawn (src/main.tsx), which takes a phone a second or more. -->
+    <div id="root"><p role="status" style="margin: 0; padding: 40vh 16px 0; min-height: 100vh; box-sizing: border-box; background: #0e1116; color: #c9ced6; text-align: center; font: 16px system-ui, sans-serif">Loading NTE Team Builder…</p></div>
+    <script>
+      // The app's own script can't be had (offline, or a deploy just now): said, rather than "Loading" for good.
+      addEventListener("error", (e) => {
+        const at = document.querySelector("#root > p[role=status]");
+        if (at && e.target instanceof HTMLScriptElement) at.innerHTML = 'NTE Team Builder couldn\'t be downloaded. Check the connection.<br><br><button onclick="location.reload()" style="font: inherit; min-height: 44px; padding: 0 20px">Reload</button>';
+      }, true);
+    </script>
+  </body>
+</html>
